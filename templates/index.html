@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Water Quality Monitoring</title>
+    <style>
+        body { font-family: Arial; text-align: center; background: #f2f2f2; }
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+    </style>
+</head>
+<body>
+
+<h1>💧 Water Quality Monitoring</h1>
+
+<div class="card">
+    <h2>🌡 Temperature</h2>
+    <h3 id="temp">-- °C</h3>
+</div>
+
+<div class="card">
+    <h2>🌫 Turbidity</h2>
+    <h3 id="turb">-- NTU</h3>
+</div>
+
+<div class="card">
+    <h2>🧪 pH</h2>
+    <h3 id="ph">--</h3>
+</div>
+
+<script>
+function updateData() {
+    fetch("/api/data")
+        .then(res => res.json())
+        .then(data => {
+            document.getElementById("temp").innerText = data.temperature + " °C";
+            document.getElementById("turb").innerText = data.turbidity + " NTU";
+            document.getElementById("ph").innerText = data.ph;
+        });
+}
+
+setInterval(updateData, 2000);
+</script>
+
+</body>
+</html>
