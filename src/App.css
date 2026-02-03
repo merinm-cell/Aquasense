@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+.home {
+  height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding-top: 80px;
+}
+
+.title {
+  font-size: 4rem;
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 50px;
+}
+
+.icon-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.icon-card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 30px;
+  border-radius: 20px;
+  width: 150px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icon-card:hover {
+  transform: scale(1.1);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.icon-card span {
+  font-size: 40px;
+}
+
+.page {
+  padding: 40px;
+}
+
+table {
+  width: 80%;
+  margin-top: 30px;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid white;
+  padding: 10px;
+  text-align: center;
+}
